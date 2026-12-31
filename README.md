@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hey, I'm Cristian! 👋
 
-<!--
-**TrinityLinkq/TrinityLinkq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Systems Administrator based in Southern California with hands-on experience managing IT infrastructure, networking, virtualization, Linux servers, and automation.
 
-Here are some ideas to get you started:
+I enjoy figuring out complex problems, building practical solutions, and learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technologies I Work With
+- **Infrastructure:** Windows Server, Hyper-V, VMware, Active Directory, Group Policy
+- **Linux & Containers:** Ubuntu Server, Docker, Docker Compose
+- **Development:** Python, Django, PostgreSQL, PowerShell
+- **Networking:** Cisco Meraki, Aruba, VLANs, DNS, DHCP, Firewalls
+- **Security & Recovery:** Microsoft 365, Entra ID, MFA, Veeam, Backup & Recovery
+
+### 🚀 What I'm Exploring
+- Infrastructure engineering and automation
+- AI-assisted application development
+- Cloud infrastructure, DevOps, and Kubernetes
+- Building reliable, secure, and maintainable systems
+
+### 🔗 Connect With Me
+[LinkedIn](https://www.linkedin.com/in/trinitylinkq/)
